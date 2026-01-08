@@ -1,0 +1,5 @@
+python-multipart
+gradio_client
+fastapi
+uvicorn
+python-dotenv

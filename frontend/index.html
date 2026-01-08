@@ -1,0 +1,273 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>FashionFit | Virtual Try-On</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet" />
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+        integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css?v=2" />
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+
+</head>
+
+
+<body>
+    <div class="pink-bg"></div>
+    <!-- Center Loading Circle (initial) -->
+    <div id="logoCircle" class="logo-circle">
+        <img src="https://media.licdn.com/dms/image/v2/D562DAQFIWdsKgCaXMg/profile-treasury-image-shrink_480_480/B56ZtMWbBaLEAM-/0/1766512505391?e=1768402800&v=beta&t=1_d7P8bkScbUYr2tWW0UN5VjP3w-gpd9kvV6p09EDLY"
+            alt="FashionFit" />
+    </div>
+    <!-- Final Top-Left Corner Logo (after animation) -->
+    <div id="cornerLogo" class="corner-logo">
+        <img
+            src="https://media.licdn.com/dms/image/v2/D562DAQFIWdsKgCaXMg/profile-treasury-image-shrink_480_480/B56ZtMWbBaLEAM-/0/1766512505391?e=1768402800&v=beta&t=1_d7P8bkScbUYr2tWW0UN5VjP3w-gpd9kvV6p09EDLY" />
+        <!-- SOCIAL DROPDOWN -->
+        <div class="logo-dropdown">
+            <a href="https://linkedin.com/in/yourid" target="_blank"><i class="fab fa-linkedin"></i></a>
+            <a href="https://github.com/yourid" target="_blank"><i class="fab fa-github"></i></a>
+            <a href="https://instagram.com/yourid" target="_blank"><i class="fab fa-instagram"></i></a>
+            <a href="https://twitter.com/yourid" target="_blank"><i class="fab fa-x-twitter"></i></a>
+            <a href="https://youtube.com/@yourid" target="_blank"><i class="fab fa-youtube"></i></a>
+        </div>
+    </div>
+    <!-- Toast Notification -->
+    <div id="toast" class="toast"></div>
+    <!-- Page Wrapper (hidden until animation ends) -->
+    <div class="page-wrapper">
+        <!-- Top Navbar -->
+        <header class="navbar">
+            <nav class="nav-inner">
+                <div class="brand-text">
+                    <span class="tagline">Virtual Try-On • Temperature & Skin-Based Recommendations</span>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <!-- ⭐ Glowing Button -->
+                    <li>
+                        <a href="#tryon" class="aezed-button">
+                            ⭐ Start Try-On
+                        </a>
+                    </li>
+                </ul>
+                <button class="nav-toggle" id="navToggle" type="button" aria-label="Toggle navigation">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <button id="themeToggle" class="theme-toggle" type="button" aria-label="Toggle theme">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </nav>
+        </header>
+        <!-- Main Content -->
+        <main>
+            <!-- Hero Section -->
+            <section id="home" class="section hero parallax" data-speed="3">
+                <div class="hero-content reveal">
+                    <h1>Welcome to <span class="accent">FashionFit</span> 👋</h1>
+                    <p>
+                        Experience advanced virtual try-on with personalized clothing recommendations based on current
+                        temperature and your skin tone.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#tryon" class="btn primary">Start Virtual Try-On</a>
+                        <a href="#recommendations" class="btn ghost">Get Recommendations</a>
+                    </div>
+                </div>
+                <div class="hero-right">
+                    <!-- Hero Image -->
+                    <div class="hero-image parallax" data-speed="5">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxZDsFNMSUJwSHgzc2m82yJyDV_ODRBAhN9A&s"
+                            alt="Fashion Model" />
+                    </div>
+                    <!-- Orbit Animation -->
+                    <div class="hero-orbit parallax" data-speed="2">
+                        <div class="orbit orbit-1"></div>
+                        <div class="orbit orbit-2"></div>
+                        <div class="orbit orbit-3"></div>
+                    </div>
+                </div>
+            </section>
+            <!-- About Section -->
+            <section id="about" class="section reveal">
+                <div class="section-header">
+                    <h2>About <span class="accent">FashionFit</span></h2>
+                    <p>A quick overview of our virtual try-on platform.</p>
+                </div>
+                <div class="about-slider">
+                    <div class="about-track">
+                        <div class="card">
+                            <h3>Virtual Try-On</h3>
+                            <p>
+                                Upload your photo to try on outfits virtually with AI pose estimation.
+                            </p>
+                        </div>
+                        <div class="card">
+                            <h3>Temperature Recommendations</h3>
+                            <p>
+                                Get clothing suggestions based on current weather from your location.
+                            </p>
+                        </div>
+                        <div class="card">
+                            <h3>Skin Tone Analysis</h3>
+                            <p>
+                                Personalized color recommendations that complement your skin tone.
+                            </p>
+                        </div>
+                        <div class="card">
+                            <h3>Technology</h3>
+                            <p>
+                                Powered by MediaPipe for AI-driven detection and recommendations.
+                            </p>
+                        </div>
+                        <!-- Duplicates for slider -->
+                        <div class="card">
+                            <h3>Virtual Try-On</h3>
+                            <p>
+                                Upload your photo to try on outfits virtually with AI pose estimation.
+                            </p>
+                        </div>
+                        <div class="card">
+                            <h3>Temperature Recommendations</h3>
+                            <p>
+                                Get clothing suggestions based on current weather from your location.
+                            </p>
+                        </div>
+                        <div class="card">
+                            <h3>Skin Tone Analysis</h3>
+                            <p>
+                                Personalized color recommendations that complement your skin tone.
+                            </p>
+                        </div>
+                        <div class="card">
+                            <h3>Technology</h3>
+                            <p>
+                                Powered by MediaPipe for AI-driven detection and recommendations.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- Virtual Try-On Section -->
+            <section id="tryon" class="section reveal">
+                <div class="section-header">
+                    <h3>Virtual <span class="accent">Try-On</span></h3>
+                    <p>Upload your photo, select an outfit, and see the result.</p>
+                </div>
+                <div class="tryon-grid">
+                    <div class="card">
+                        <h3>Upload Your Photo</h3>
+                        <div id="userDropZone" class="upload-box">
+                            <i class="fas fa-cloud-upload-alt"></i>
+                            <p>Drag & Drop or Click</p>
+                            <input type="file" id="userImage" accept="image/*" hidden />
+                        </div>
+                        <canvas id="userCanvas" width="300" height="400"></canvas>
+                        <p class="or-text">OR Choose from list</p>
+                        <div class="image-grid" id="userGrid">
+                            <img src="demo_assets/a1.jpeg" class="grid-item" data-value="a1" alt="a1">
+                            <img src="demo_assets/a2.jpg" class="grid-item" data-value="a2" alt="a2">
+                            <img src="demo_assets/a3.png" class="grid-item" data-value="a3" alt="a3">
+                            <img src="demo_assets/a4.png" class="grid-item" data-value="a4" alt="a4">
+                            <img src="demo_assets/a5.png" class="grid-item" data-value="a5" alt="a5">
+                        </div>
+                    </div>
+                    <div class="card">
+                        <h3>Select Outfit</h3>
+                        <div id="outfitDropZone" class="upload-box">
+                            <i class="fas fa-tshirt"></i>
+                            <p>Upload Outfit (Drag & Drop)</p>
+                            <input type="file" id="outfitImageInput" accept="image/*" hidden />
+                        </div>
+                        <p class="or-text">OR Choose from list</p>
+                        <div class="image-grid" id="outfitGrid">
+                            <img src="demo_assets/b1.jpg" class="grid-item" data-value="b1" alt="b1">
+                            <img src="demo_assets/b2.png" class="grid-item" data-value="b2" alt="b2">
+                            <img src="demo_assets/b3.jpg" class="grid-item" data-value="b3" alt="b3">
+                            <img src="demo_assets/b4.png" class="grid-item" data-value="b4" alt="b4">
+                            <img src="demo_assets/b5.png" class="grid-item" data-value="b5" alt="b5">
+                        </div>
+                        <img id="outfitPreview" src="" alt="Outfit Preview" style="max-width: 100%; display: none;" />
+                    </div>
+                    <div class="card">
+                        <h3>Result</h3>
+                        <canvas id="resultCanvas" width="300" height="400"></canvas>
+                        <div id="loadingOverlay" class="loading-overlay" style="display: none;">
+                            <div class="loader"></div>
+                            <p class="loading-text">Generating Magic...</p>
+                        </div>
+                        <button id="tryOnBtn" type="button" class="btn primary">Try On</button>
+                    </div>
+                </div>
+            </section>
+            <!-- Personalized Recommendations Section -->
+            <!-- Personalized Recommendations Section -->
+            <section id="recommendations" class="section reveal">
+                <div class="section-header">
+                    <h2>Personalized <span class="accent">Recommendations</span></h2>
+                    <p>Based on temperature, skin tone, size, and cloth type. Click any item to select it for the
+                        Virtual Try-On section.</p>
+                </div>
+                <div class="rec-controls">
+                    <select id="clothType" class="select-input">
+                        <option value="">Select Cloth Type</option>
+                        <option value="t-shirt">T-Shirt</option>
+                        <option value="jacket">Jacket</option>
+                        <option value="dress">Dress</option>
+                        <!-- <option value="hoodie">Hoodie</option> -->
+                        <!-- Add more types as needed -->
+                    </select>
+                    <select id="sizeSelect" class="select-input">
+                        <option value="">Select Size</option>
+                        <option value="S">S</option>
+                        <option value="M">M</option>
+                        <option value="L">L</option>
+                        <option value="XL">XL</option>
+                        <option value="XXL">XXL</option>
+                        <option value="XXXL">XXXL</option>
+                    </select>
+                    <select id="tempSelect" class="select-input">
+                        <option value="">Auto Detect Temperature</option>
+                        <option value="hot">Hot (more than 25°C)</option>
+                        <option value="mild">Mild (10-25°C)</option>
+                        <option value="cold">Cold (less than 10°C) </option>
+                    </select>
+                </div>
+                <button id="getRec" type="button" class="btn primary">Get Recommendations</button>
+                <div id="recClothes" class="rec-slider">
+                    <h3>Recommended Clothes</h3>
+                    <div class="rec-track">
+                        <!-- Dynamically populated -->
+                    </div>
+                </div>
+                <div id="recOutfits" class="rec-slider">
+                    <h3>Recommended Full Outfits</h3>
+                    <div class="rec-track">
+                        <!-- Dynamically populated -->
+                    </div>
+                </div>
+            </section>
+        </main>
+        <!-- Footer -->
+        <footer class="footer">
+            <p>© <span id="year"></span> FashionFit. All rights reserved.</p>
+        </footer>
+        <!-- Back to Top Button -->
+        <button id="backToTop" class="back-to-top" type="button" aria-label="Back to top">
+            <i class="fas fa-arrow-up"></i>
+        </button>
+    </div>
+    <script type="module" src="script.js?v=2"></script>
+</body>
+
+</html>
